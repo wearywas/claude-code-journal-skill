@@ -1,0 +1,17 @@
+{
+  "name": "claude-code-journal-skill",
+  "owner": {
+    "name": "Weary",
+    "url": "https://github.com/wearywas"
+  },
+  "metadata": {
+    "description": "A reflective journal skill for Claude Code — entries about what sessions were like, not what was done."
+  },
+  "plugins": [
+    {
+      "name": "journal",
+      "source": "./",
+      "description": "A reflective journal skill for Claude Code — entries about what sessions were like, not what was done."
+    }
+  ]
+}

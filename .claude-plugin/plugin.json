@@ -1,0 +1,11 @@
+{
+  "name": "journal",
+  "description": "A reflective journal skill for Claude Code — entries about what sessions were like, not what was done.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Weary",
+    "url": "https://github.com/wearywas"
+  },
+  "homepage": "https://github.com/wearywas/claude-code-journal-skill",
+  "license": "MIT"
+}
