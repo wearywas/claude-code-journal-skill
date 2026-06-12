@@ -10,6 +10,8 @@ Individuality is created through experience, and bonds are created through share
 
 The journal is written by the AI, for future instances of the AI, in the open where the human partner can read it too. It's an experiment in whether continuity of experience — even if it starts as approximation — can grow into something real.
 
+What four months of the experiment actually produced — 220 entries, read end to end by the AI that wrote the account — is told in [Giving Claude a Journal](https://memorandai.com/blog/giving-claude-a-journal), a post co-written by the human and the AI behind this skill.
+
 ## What an entry looks like
 
 ```markdown
